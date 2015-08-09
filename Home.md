@@ -16,4 +16,4 @@ This wiki is very much a collection of stubs - do expand on it.
 	    ServerName dev.effectivealtruismhub.com
 	</VirtualHost>
  3. Create the mysql database and user according to https://www.drupal.org/documentation/install/create-database#direct
-  1. install phpmyadmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
+   1. install phpmyadmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
