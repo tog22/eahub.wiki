@@ -11,18 +11,20 @@ This wiki is very much a collection of stubs - do expand on it.
 # Setting up a local development copy under ubuntu
 1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal.
 2. Follow instructions on https://www.drupal.org/node/823990 to set up a multisite configuration for Drupal.
-  1. Append the line `127.0.0.1 dev.effectivealtruismhub.com` to `/etc/hosts`.
+  1. Append the line `127.0.0.1 effectivealtruismhub.com` to `/etc/hosts`.
   2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
 
     ```
     <VirtualHost *:80>
       DocumentRoot /var/www/drupal
-      ServerName dev.effectivealtruismhub.com
+      ServerName effectivealtruismhub.com
     </VirtualHost>
     ```
 
 3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database#direct.
   1. Install phpMyAdmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04.
   2. You might need to increase the php upload limit when importing the dump of the SQL data, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
-  
+
+4. You also need to install the webform module (https://www.drupal.org/project/webform). Create a /all/modules folder in the drupal sites directory and extract it there.
+
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
