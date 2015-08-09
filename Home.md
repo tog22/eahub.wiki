@@ -10,3 +10,8 @@ This wiki is very much a collection of stubs - do expand on it.
 1. Follow instructions on https://help.ubuntu.com/community/Drupal to install apache, mysql, php, and finally drupal
 2. Follow instructions on https://www.drupal.org/node/823990 to set up a multisite configuration for drupal
  1. append the line 127.0.0.1 dev.effectivealtruismhub.com to /etc/hosts
+ 2. Add the following to /etc/apache2/sites-enabled/000-default.conf
+	<VirtualHost *:80>
+	    DocumentRoot /var/www/drupal
+	    ServerName dev.effectivealtruismhub.com
+	</VirtualHost>
