@@ -20,4 +20,6 @@ This wiki is very much a collection of stubs - do expand on it.
     ```
 
 3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database#direct.
-4. Install phpMyAdmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04.
+  1. Install phpMyAdmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04.
+  2. You might need to increase the php upload limit when importing the dump of the SQL data, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
+  
