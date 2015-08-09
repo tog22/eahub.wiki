@@ -4,6 +4,8 @@ This wiki is very much a collection of stubs - do expand on it.
 
 1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack (for ubuntu, instructions on https://help.ubuntu.com/community/Drupal are fairly straightforward)
 2. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
+  1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that.
+  2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has *some* of the codebase. You should add the files in that to the folder you create for your local copy in your-local-copy-of-drupal/sites/ (someone edit this to be clearer!)
 3. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
 
 # Setting up a local development copy under ubuntu
