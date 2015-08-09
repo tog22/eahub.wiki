@@ -5,3 +5,8 @@ This wiki is very much a collection of stubs - do expand on it.
 1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack (for ubuntu, instructions on https://help.ubuntu.com/community/Drupal are fairly straightforward)
 2. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
 3. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
+
+# Setting up a local development copy under ubuntu
+1. Follow instructions on https://help.ubuntu.com/community/Drupal to install apache, mysql, php, and finally drupal
+2. Follow instructions on https://www.drupal.org/node/823990 to set up a multisite configuration for drupal
+ 1. append the line 127.0.0.1 dev.effectivealtruismhub.com to /etc/hosts
