@@ -25,4 +25,4 @@ This wiki is very much a collection of stubs - do expand on it.
   1. Install phpMyAdmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04.
   2. You might need to increase the php upload limit when importing the dump of the SQL data, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
   
-The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page.
+The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
