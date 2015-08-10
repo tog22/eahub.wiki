@@ -9,7 +9,7 @@ This wiki is very much a collection of stubs - do expand on it.
 3. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
 
 # Setting up a local development copy under Ubuntu
-1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal.
+1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal (Drupal 7).
 2. Now you need to set up a multisite configuration for drupal. Steps adapted from https://www.drupal.org/node/823990
   1. Append the line `127.0.0.1 local.effectivealtruismhub.com` to `/etc/hosts`.
   2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
@@ -23,18 +23,20 @@ This wiki is very much a collection of stubs - do expand on it.
 
   3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database
     * You can install phpMyAdmin according to the first section of https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
-  4. Follow steps 5 and 6 of https://www.drupal.org/node/823990. In step 6, also set 
+  4. Follow steps 5 and 6 of https://www.drupal.org/node/823990. 
+    * In step 6, also set 
 
     ```
     $base_url = 'http://local.effectivealtruismhub.com';
     ```
   
-From Tom you need to get:
-* A dump of SQL data, which you need to import into the database (you can do this with phpmyadmin)
-  * You might need to increase the php upload limit, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
-  * You might need to run install.php
-* A tar of modules and a tar of libraries, which you can extract into the drupal sites/all directory (create /all if it doesn't exist already)
-* The admin password
+  5. From Tom you need to get:
+    1. A tar of modules and a tar of libraries, which you can extract into the drupal sites/all directory (create /all if it doesn't exist already)
+    2. A dump of SQL data, which you need to import into the database (you can do this with phpmyadmin)
+      * You might need to increase the php upload limit, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
+      * You might need to run local.effectivealtruismhub.com/install.php before importing the SQL (I did, but I don't think this is necessary)
+    3. The admin password
+    4. A dump of the files directory, to extract in sites/effectivealtruismhub.com
 
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
 
