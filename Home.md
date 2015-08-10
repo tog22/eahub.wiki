@@ -11,13 +11,13 @@ This wiki is very much a collection of stubs - do expand on it.
 # Setting up a local development copy under ubuntu
 1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal.
 2. Follow instructions on https://www.drupal.org/node/823990 to set up a multisite configuration for Drupal.
-  1. Append the line `127.0.0.1 effectivealtruismhub.com` to `/etc/hosts`.
+  1. Append the line `127.0.0.1 local.effectivealtruismhub.com` to `/etc/hosts`.
   2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
 
     ```
     <VirtualHost *:80>
       DocumentRoot /var/www/drupal
-      ServerName effectivealtruismhub.com
+      ServerName local.effectivealtruismhub.com
     </VirtualHost>
     ```
 
