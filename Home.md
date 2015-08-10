@@ -31,10 +31,12 @@ This wiki is very much a collection of stubs - do expand on it.
   3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database
     * You can install phpMyAdmin according to the first section of https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
   4. Follow steps 5 and 6 of https://www.drupal.org/node/823990. 
-    * In step 5, you want to create a symbolic link from the drupal sites/local.effectivealtruismhub.com to  sites/effectivealtruismhub.com in the github repository directory. (For me, drupal sites directory was located at /usr/share/drupal7/sites)
+    * In step 5, you want to create a symbolic link from the drupal sites/local.effectivealtruismhub.com and sites/local.effectivealtruismhub.com to  sites/effectivealtruismhub.com in the github repository directory. (For me, drupal sites directory was located at /usr/share/drupal7/sites)
 
       ```
       ln -s /usr/share/drupal7/sites/local.effectivealtruismhub.com path-to-repo/eahub/sites/effectivealtruismhub.com
+      ln -s /usr/share/drupal7/sites/effectivealtruismhub.com path-to-repo/eahub/sites/effectivealtruismhub.com
+
       ```
 
     * In step 6, also set 
