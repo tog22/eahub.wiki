@@ -13,15 +13,18 @@ This wiki is very much a collection of stubs - do expand on it.
 2. Now you need to set up a multisite configuration for drupal. Steps adapted from https://www.drupal.org/node/823990
   1. Append the line `127.0.0.1 local.effectivealtruismhub.com` to `/etc/hosts`.
   2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
+
     ```
     <VirtualHost *:80>
       DocumentRoot /var/www/drupal
       ServerName local.effectivealtruismhub.com
     </VirtualHost>
     ```
+
   3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database
     * You can install phpMyAdmin according to the first section of https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
   4. Follow steps 5 and 6 of https://www.drupal.org/node/823990. In step 6, also set 
+
     ```
     $base_url = 'http://local.effectivealtruismhub.com';
     ```
