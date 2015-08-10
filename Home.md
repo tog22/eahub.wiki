@@ -10,7 +10,7 @@ This wiki is very much a collection of stubs - do expand on it.
 
 # Setting up a local development copy under ubuntu
 1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal.
-2. Follow instructions on https://www.drupal.org/node/823990 to set up a multisite configuration for Drupal.
+2. Now you need to set up a multisite configuration for drupal. Follow instructions on https://www.drupal.org/node/823990 to set up a multisite configuration for Drupal.
   1. Append the line `127.0.0.1 local.effectivealtruismhub.com` to `/etc/hosts`.
   2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
     ```
@@ -19,13 +19,14 @@ This wiki is very much a collection of stubs - do expand on it.
       ServerName local.effectivealtruismhub.com
     </VirtualHost>
     ```
-  3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database#direct.
+  3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database.
     1. Install phpMyAdmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04.
-3. Import the dump of the SQL data (can do this in phpmyadmin)
-  2. You might need to increase the php upload limit, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
 
-You also need to get a tar of modules and a tar of libraries from Tom, extract the file into the drupal sites directory.
-Also ask Tom for the admin account password.
+From Tom you need to get:
+* A dump of SQL data, which you need to import into the database (you can do this with phpmyadmin)
+  * You might need to increase the php upload limit, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
+* A tar of modules and a tar of libraries, which you can extract into the drupal sites/all directory (create /all if it doesn't exist already)
+* The admin password
 
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
 
