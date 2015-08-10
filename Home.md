@@ -43,7 +43,7 @@ This wiki is very much a collection of stubs - do expand on it.
 
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
 
-You might need to clear the caches (go to local.effectivealtruismhub.com/admin/config/development/performance and select to clear the caches) and reset the theme (local.effectivealtruismhub.com/admin/appearance/settings/corporateclean) before everything displays properly.
+You might need to clear the caches (go to http://local.effectivealtruismhub.com/admin/config/development/performance and select to clear the caches) and reset the theme (http://local.effectivealtruismhub.com/admin/appearance/settings/corporateclean) before everything displays properly.
 
 # How to set up a local development copy on Windows/Mac
 1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack
