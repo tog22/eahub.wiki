@@ -16,8 +16,7 @@ This wiki is very much a collection of stubs - do expand on it.
    ```
    cp -r path-to-repo/eahub/sites/all /usr/share/drupal7/sites
    ```
-
-4. Now you need to set up a multisite configuration for drupal. Steps adapted from https://www.drupal.org/node/823990
+4. Now you need to set up a multisite configuration for drupal. (Steps adapted from https://www.drupal.org/node/823990)
   1. Append the line `127.0.0.1 local.effectivealtruismhub.com` to `/etc/hosts`.
   2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
 
@@ -29,8 +28,7 @@ This wiki is very much a collection of stubs - do expand on it.
     ```
   3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database
     * You can install phpMyAdmin according to the first section of https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
-  4. Follow steps 5 and 6 of https://www.drupal.org/node/823990. 
-    * In step 5, you want to create a symbolic link from the drupal sites/local.effectivealtruismhub.com and sites/local.effectivealtruismhub.com to  sites/effectivealtruismhub.com in the github repository directory. (For me, drupal sites directory was located at /usr/share/drupal7/sites)
+  4. Tell drupal where to find your development directory (For me, drupal sites directory was located at /usr/share/drupal7/sites)
 
       ```
       ln -s /usr/share/drupal7/sites/local.effectivealtruismhub.com path-to-repo/eahub/sites/effectivealtruismhub.com
@@ -38,15 +36,17 @@ This wiki is very much a collection of stubs - do expand on it.
 
       ```
 
-    * In step 6, also set 
+   5. Create local copy of dbconfig and settings. Afterwards, modify dbconfig.php to match the database, user and password you created in step 3
 
        ```
-       $base_url = 'http://local.effectivealtruismhub.com';
+       cp path-to-repo/eahub/sites/effectivealtruismhub.com/dev.dbconfig.php path-to-repo/eahub/sites/effectivealtruismhub.com/dbconfig.php
+       cp path-to-repo/eahub/sites/effectivealtruismhub.com/dev.settings.php path-to-repo/eahub/sites/effectivealtruismhub.com/settings.php
+
        ```
 
   5. From Tom you need to get:
     1. A dump of SQL data, which you need to import into the database (you can do this with phpmyadmin)
-      * You might need to increase the php upload limit, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
+      * You might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
       * You might need to run local.effectivealtruismhub.com/install.php before importing the SQL (I did, but I don't think this is necessary)
     2. The admin password
 
