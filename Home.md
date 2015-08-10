@@ -13,18 +13,18 @@ This wiki is very much a collection of stubs - do expand on it.
 2. Follow instructions on https://www.drupal.org/node/823990 to set up a multisite configuration for Drupal.
   1. Append the line `127.0.0.1 local.effectivealtruismhub.com` to `/etc/hosts`.
   2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
-
     ```
     <VirtualHost *:80>
       DocumentRoot /var/www/drupal
       ServerName local.effectivealtruismhub.com
     </VirtualHost>
     ```
+  3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database#direct.
+    1. Install phpMyAdmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04.
+3. Import the dump of the SQL data (can do this in phpmyadmin)
+  2. You might need to increase the php upload limit, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
 
-3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database#direct.
-  1. Install phpMyAdmin according to https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04.
-  2. You might need to increase the php upload limit when importing the dump of the SQL data, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
-
-4. You also need to install the webform module (https://www.drupal.org/project/webform). Create a /all/modules folder in the drupal sites directory and extract it there.
+You also need to get a bunch of modules from Tom, extract the file into the drupal sites directory.
+Also ask Tom for the admin account password.
 
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
