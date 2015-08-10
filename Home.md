@@ -24,7 +24,9 @@ This wiki is very much a collection of stubs - do expand on it.
 3. Import the dump of the SQL data (can do this in phpmyadmin)
   2. You might need to increase the php upload limit, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin
 
-You also need to get a bunch of modules from Tom, extract the file into the drupal sites directory.
+You also need to get a tar of modules and a tar of libraries from Tom, extract the file into the drupal sites directory.
 Also ask Tom for the admin account password.
 
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
+
+You might need to clear the caches (go to local.effectivealtruismhub.com/admin/config/development/performance and select to clear the caches) and reset the theme (local.effectivealtruismhub.com/admin/appearance/settings/corporateclean) before everything displays properly.
