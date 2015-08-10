@@ -26,9 +26,9 @@ This wiki is very much a collection of stubs - do expand on it.
   4. Follow steps 5 and 6 of https://www.drupal.org/node/823990. 
     * In step 6, also set 
 
-    ```
-    $base_url = 'http://local.effectivealtruismhub.com';
-    ```
+       ```
+       $base_url = 'http://local.effectivealtruismhub.com';
+       ```
   
   5. From Tom you need to get:
     1. A tar of modules and a tar of libraries, which you can extract into the drupal sites/all directory (create /all if it doesn't exist already)
