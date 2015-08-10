@@ -14,7 +14,7 @@ This wiki is very much a collection of stubs - do expand on it.
 3. Copy the contents of eahub/sites/all into the sites/all of the drupal sites directory (For me, drupal sites directory was located at /usr/share/drupal7/sites)
 
    ```
-   cp path-to-repo/eahub/sites/all /usr/share/drupal7/sites
+   cp -r path-to-repo/eahub/sites/all /usr/share/drupal7/sites
    ```
 
 4. Now you need to set up a multisite configuration for drupal. Steps adapted from https://www.drupal.org/node/823990
