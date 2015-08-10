@@ -1,14 +1,6 @@
 This wiki is very much a collection of stubs - do expand on it.
 
-# How to set up a local development copy of EA Hub itself
-
-1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack (for ubuntu, instructions on https://help.ubuntu.com/community/Drupal are fairly straightforward)
-2. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
-  1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that.
-  2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has *some* of the codebase. You should add the files in that to the folder you create for your local copy in your-local-copy-of-drupal/sites/ (someone edit this to be clearer!)
-3. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
-
-# Setting up a local development copy under Ubuntu
+# How to set up a local development copy under Ubuntu
 1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal (Drupal 7).
 2. Clone the eahub git repository (into your directory of choice)
 3. Copy the contents of eahub/sites/all into the sites/all of the drupal sites directory (For me, drupal sites directory was located at /usr/share/drupal7/sites)
@@ -43,9 +35,8 @@ This wiki is very much a collection of stubs - do expand on it.
        cp path-to-repo/eahub/sites/effectivealtruismhub.com/dev.settings.php path-to-repo/eahub/sites/effectivealtruismhub.com/settings.php
 
        ```
-
-  5. From Tom you need to get:
-    1. A dump of SQL data, which you need to import into the database (you can do this with phpmyadmin)
+  6. From Tom you need to get:
+    1. A dump of SQL data, to import into the database (you can do this with phpmyadmin)
       * You might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
       * You might need to run local.effectivealtruismhub.com/install.php before importing the SQL (I did, but I don't think this is necessary)
     2. The admin password
@@ -53,3 +44,10 @@ This wiki is very much a collection of stubs - do expand on it.
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
 
 You might need to clear the caches (go to local.effectivealtruismhub.com/admin/config/development/performance and select to clear the caches) and reset the theme (local.effectivealtruismhub.com/admin/appearance/settings/corporateclean) before everything displays properly.
+
+# How to set up a local development copy on Windows/Mac
+1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack
+2. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
+  1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that.
+  2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has the codebase. You need to add or link the effectivealtruismhub.com directory into sites directory of your local drupal installation your-local-copy-of-drupal/sites/ 
+3. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
