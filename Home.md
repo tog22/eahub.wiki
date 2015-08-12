@@ -1,6 +1,9 @@
 This wiki is very much a collection of stubs - do expand on it.
 
 # How to set up a local development copy under Ubuntu
+
+You can follow similar steps on a Mac using your own AMP stack (MAMP is recommended). The file paths will just be slightly different.
+
 1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal (Drupal 7).
 2. Clone the eahub git repository (into your directory of choice)
 3. Copy the contents of eahub/sites/all into the sites/all of the drupal sites directory (For me, drupal sites directory was located at /usr/share/drupal7/sites)
@@ -8,9 +11,9 @@ This wiki is very much a collection of stubs - do expand on it.
    ```
    cp -r path-to-repo/eahub/sites/all /usr/share/drupal7/sites
    ```
-4. Now you need to set up a multisite configuration for drupal. (Steps adapted from https://www.drupal.org/node/823990)
+4. Now you need to set up a multisite configuration for drupal. (Steps adapted from https://www.drupal.org/node/823990 . This uses a standard Apache 'virtual hosts' setup, which you can Google.)
   1. Append the line `127.0.0.1 local.effectivealtruismhub.com` to `/etc/hosts`.
-  2. Add the following to `/etc/apache2/sites-enabled/000-default.conf`:
+  2. Add the following to your Apache config file (ideally the virtual hosts config file specifically), e.g. on Ubuntu `/etc/apache2/sites-enabled/000-default.conf`:
 
     ```
     <VirtualHost *:80>
@@ -37,7 +40,8 @@ This wiki is very much a collection of stubs - do expand on it.
        ```
   6. From Tom you need to get:
     1. A dump of SQL data, to import into the database (you can do this with phpmyadmin or via the `mysql` command line command)
-      * If you use phpmyadming, you might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
+      * If you use phpmyadmin, you might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
+      * On the command line, run `mysql -u root_user_name -p local_database_name < /path/to/import_file.sql`
       * You might need to run local.effectivealtruismhub.com/install.php before importing the SQL (I did, but I don't think this is necessary)
     2. The admin password
 
