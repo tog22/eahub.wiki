@@ -4,7 +4,9 @@ This wiki is very much a collection of stubs - do expand on it.
 
 You can follow similar steps on a Mac using your own AMP stack (MAMP is recommended). The file paths will just be slightly different.
 
-1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL, PHP, and finally Drupal (Drupal 7).
+1. Install Drupal.
+  1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL and PHP, and finally Drupal (Drupal 7).
+  1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Drupal 7.
 2. Clone the eahub git repository (into your directory of choice)
 3. Copy the contents of eahub/sites/all into the sites/all of the drupal sites directory (For me, drupal sites directory was located at /usr/share/drupal7/sites)
 
