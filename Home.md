@@ -19,7 +19,7 @@ This wiki is very much a collection of stubs - do expand on it.
     </VirtualHost>
     ```
   3. Create the MySQL database and user according to https://www.drupal.org/documentation/install/create-database
-    * You can install phpMyAdmin according to the first section of https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
+    * You can do this either via the command line (primarily using the `mysql` command) or via a GUI using 'phpMyAdmin'. YOu can install phpMyAdmin according to the first section of https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-phpmyadmin-on-ubuntu-14-04
   4. Tell drupal where to find your development directory (For me, drupal sites directory was located at /usr/share/drupal7/sites)
 
       ```
@@ -36,8 +36,8 @@ This wiki is very much a collection of stubs - do expand on it.
 
        ```
   6. From Tom you need to get:
-    1. A dump of SQL data, to import into the database (you can do this with phpmyadmin)
-      * You might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
+    1. A dump of SQL data, to import into the database (you can do this with phpmyadmin or via the `mysql` command line command)
+      * If you use phpmyadming, you might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
       * You might need to run local.effectivealtruismhub.com/install.php before importing the SQL (I did, but I don't think this is necessary)
     2. The admin password
 
