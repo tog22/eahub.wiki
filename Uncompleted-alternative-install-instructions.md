@@ -37,13 +37,7 @@ You can follow similar steps on a Mac using your own AMP stack (MAMP is recommen
 
       ```
 
-   5. Create local copy of dbconfig and settings. Afterwards, modify dbconfig.php to match the database, user and password you created in step 3
-
-       ```
-       cp path-to-repo/eahub/sites/effectivealtruismhub.com/dev.dbconfig.php path-to-repo/eahub/sites/effectivealtruismhub.com/dbconfig.php
-       cp path-to-repo/eahub/sites/effectivealtruismhub.com/dev.settings.php path-to-repo/eahub/sites/effectivealtruismhub.com/settings.php
-
-       ```
+   5. Copy the settings.php file that was created when you first installed Drupal, and that you backed up, to /usr/share/drupal7/sites/local.effectivealtruismhub.com/settings.php . Ideally set git up to ignore this file.
   6. From Tom you need to get:
     1. A dump of SQL data, to import into the database (you can do this with phpmyadmin or via the `mysql` command line command)
       * If you use phpmyadmin, you might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
