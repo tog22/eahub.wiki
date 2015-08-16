@@ -55,7 +55,7 @@ You might need to clear the caches (go to http://local.effectivealtruismhub.com/
 
 # How to set up a local development copy on Windows/Mac
 1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack
-2. Go drupal.org and download the latest version of drupal.
+2. Go https://www.drupal.org/project/drupal and download the latest version of drupal.
 3. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
   1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that.
   2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has the codebase. Run 'git clone https://github.com/tog22/eahub' to get a local copy of it. Copy the contents of eahub/sites into the sites directory of your local drupal installation. Copy both the 'effectivealtruismhub.com' and 'all' directories into drupal.
