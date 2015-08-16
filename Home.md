@@ -55,8 +55,9 @@ You might need to clear the caches (go to http://local.effectivealtruismhub.com/
 
 # How to set up a local development copy on Windows/Mac
 1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack
-2. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
+2. Go drupal.org and download the latest version of drupal.
+3. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
   1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that.
-  2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has the codebase. You need to add or link the effectivealtruismhub.com directory into sites directory of your local drupal installation your-local-copy-of-drupal/sites/ 
+  2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has the codebase. Run 'git clone https://github.com/tog22/eahub' to get a local copy of it. Copy the contents of eahub/sites into the sites directory of your local drupal installation. Copy both the 'effectivealtruismhub.com' and 'all' directories into drupal.
   3. Within your local version of /sites/effectivealtruismhub.com/, copy dev.settings.php and dev.dbconfig.php into versions of those files without the 'dev.' prefix.
-3. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
+4. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
