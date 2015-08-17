@@ -42,13 +42,14 @@ You can follow similar steps on a Mac using your own AMP stack (MAMP is recommen
        cp path-to-repo/eahub/sites/effectivealtruismhub.com/dev.settings.php path-to-repo/eahub/sites/effectivealtruismhub.com/settings.php
 
        ```
-  6. From Tom you need to get:
-    1. A dump of SQL data, to import into the database (you can do this with phpmyadmin or via the `mysql` command line command)
+  6. Download and import the database.
+    1. Download it using the details at http://bit.ly/1KXRPLu . You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that, or just click "Request Access".
+    2. Import it. You can do this with phpmyadmin or via the `mysql` command line command.
       * If you use phpmyadmin, you might need to increase the php upload limit in php.ini, follow instructions on http://stackoverflow.com/questions/3958615/import-file-size-limit-in-phpmyadmin (I found php.ini in /etc/php5/apache2/php.ini)
       * On the command line, run `mysql -u root_user_name -p local_database_name < /path/to/import_file.sql`
       * You might need to run local.effectivealtruismhub.com/install.php before importing the SQL (I did, but I don't think this is necessary)
-    2. The admin password
-5. Log in via the link at the top right (which will take you to /user/login relative to your local install).
+5. Start your AMP stack if you haven't already. Visit http://local.effectivealtruismhub.com. If it looks like the EA Hub, congrats, you're up and running!
+6. Log in via the link at the top right (which will take you to /user/login relative to your local install).
   1. An admin password for local copies is at http://bit.ly/1KXRPLu . If you don't already have access to it from getting the database ou'll need to ask Tom Ash <tog.ash@gmail.com> for access to that, or just click "Request Access".
 
 The section Enabling Error Reporting on https://www.drupal.org/node/158043 can be helpful in dealing with situations where you get a completely blank page (index.php is at /usr/share/drupal7.index.php).
@@ -59,10 +60,10 @@ You might need to clear the caches (go to http://local.effectivealtruismhub.com/
 1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack
 2. Go https://www.drupal.org/project/drupal and download and install the latest version of drupal.
 3. Download a copy of the codebase and the database.
-  1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that, or just click "Request Access".
   2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has the codebase. Run 'git clone https://github.com/tog22/eahub' to get a local copy of it. 
   3. Copy the contents of eahub/sites into the sites directory of your local drupal installation, including both the 'effectivealtruismhub.com' and 'all' directories. It's ok to overwrite the old 'all' directory, if you just downloaded drupal.
   4. Within your local version of /sites/effectivealtruismhub.com/, copy dev.settings.php and dev.dbconfig.php into versions of those files without the 'dev.' prefix. [not sure this is needed with Acquia DD - can someone confirm and edit if so? --Tom]
+  1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that, or just click "Request Access".
 4. Follow the standard Acquia Dev Desktop for importing a site from the Drupal code directory you just set up:
   1. Click the '+' button at the bottom left and select "Import local drupal site..." to get started.
   2. Set the local codebase folder to your Drupal code directory.
