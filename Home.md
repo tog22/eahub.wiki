@@ -55,9 +55,18 @@ You might need to clear the caches (go to http://local.effectivealtruismhub.com/
 
 # How to set up a local development copy on Windows/Mac
 1. Download and install Acquia Dev Desktop (easiest approach for Windows and Mac), or install an AMP stack
-2. Go https://www.drupal.org/project/drupal and download the latest version of drupal.
-3. Download a copy of the codebase and the database (instructions to come, for now contact Tom). Extract them if they're compressed.
-  1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that.
-  2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has the codebase. Run 'git clone https://github.com/tog22/eahub' to get a local copy of it. Copy the contents of eahub/sites into the sites directory of your local drupal installation. Copy both the 'effectivealtruismhub.com' and 'all' directories into drupal.
-  3. Within your local version of /sites/effectivealtruismhub.com/, copy dev.settings.php and dev.dbconfig.php into versions of those files without the 'dev.' prefix.
-4. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov )
+2. Go https://www.drupal.org/project/drupal and download and install the latest version of drupal.
+3. Download a copy of the codebase and the database.
+  1. http://bit.ly/1KXRPLu has instructions on getting the database. You'll need to ask Tom Ash <tog.ash@gmail.com> for access to that, or just click "Request Access".
+  2. https://github.com/tog22/eahub/tree/master/sites/effectivealtruismhub.com has the codebase. Run 'git clone https://github.com/tog22/eahub' to get a local copy of it. 
+  3. Copy the contents of eahub/sites into the sites directory of your local drupal installation, including both the 'effectivealtruismhub.com' and 'all' directories. It's ok to overwrite the old 'all' directory, if you just downloaded drupal.
+  4. Within your local version of /sites/effectivealtruismhub.com/, copy dev.settings.php and dev.dbconfig.php into versions of those files without the 'dev.' prefix.
+4. Follow the standard Acquia Dev Desktop for importing a site based on these (you can see them at http://tog.philosofiles.com/uploads/specific-people-only/eahub-tutorials-for-chris-c/how-to-set-up-acquia-dev-desktop-for-chris.mov , or just follow step-by-step below.
+  1. Select "Import local drupal site..." to get started.
+  2. Set the local codebase folder to your Drupal code directory.
+  3. Select "Start with MySQL database dump file" in the database menu
+  4. To select a dump file, find the database file you just downloaded. It should be called something like eahub_db_day08-18hrs-30mins.sql.gz
+  5. Click OK to move to the next screen
+  6. Click the link to the local site. If it looks like the EA Hub, congrats, you're up and running!
+
+
