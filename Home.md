@@ -21,7 +21,7 @@ You can follow similar steps on a Mac using your own AMP stack (MAMP is recommen
 
     ```
     <VirtualHost *:80>
-      DocumentRoot /var/www/drupal
+      DocumentRoot /usr/share/drupal7
       ServerName local.effectivealtruismhub.com
     </VirtualHost>
     ```
