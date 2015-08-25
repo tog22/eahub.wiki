@@ -30,8 +30,8 @@ You can follow similar steps on a Mac using your own AMP stack (MAMP is recommen
   4. Tell drupal where to find your development directory (For me, drupal sites directory was located at /usr/share/drupal7/sites)
 
       ```
-      ln -s /usr/share/drupal7/sites/local.effectivealtruismhub.com path-to-repo/eahub/sites/effectivealtruismhub.com
-      ln -s /usr/share/drupal7/sites/effectivealtruismhub.com path-to-repo/eahub/sites/effectivealtruismhub.com
+      ln -s path-to-repo/eahub/sites/effectivealtruismhub.com /usr/share/drupal7/sites/local.effectivealtruismhub.com
+      ln -s path-to-repo/eahub/sites/effectivealtruismhub.com /usr/share/drupal7/sites/effectivealtruismhub.com
 
       ```
 
