@@ -35,7 +35,7 @@ You can follow similar steps on a Mac using your own AMP stack (MAMP is recommen
 
       ```
 
-   5. Create local copy of dbconfig and settings. Afterwards, modify dbconfig.php to match the database, user and password you created in step 3
+   5. Create local copy of dbconfig and settings. Afterwards, modify dbconfig.php to match the database, user and password you created in step 3 (replace mysql-db-for-eahub, mysql-user-for-eahub and mysql-user-for-eahub)
 
        ```
        cp path-to-repo/eahub/sites/effectivealtruismhub.com/dev.dbconfig.php path-to-repo/eahub/sites/effectivealtruismhub.com/dbconfig.php
