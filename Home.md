@@ -9,7 +9,7 @@ You can follow similar steps on a Mac using your own AMP stack (MAMP is recommen
 1. Install Drupal.
   1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Apache, MySQL and PHP.
   1. Follow instructions on https://help.ubuntu.com/community/Drupal to install Drupal 7. Before actually running http://local.effectivealtruismhub.com/install.php you may need to do some of the set up steps below.
-2. Clone the eahub Git repository into your directory of choice. `git clone git@github.com:tog22/eahub.git`.
+2. Clone the eahub Git repository into your directory of choice.
 3. Copy the contents of `eahub/sites/all` into the `sites/all` of the Drupal `sites` directory. (For me, Drupal sites directory was located at `/usr/share/drupal7/sites`.)
 
    ```
