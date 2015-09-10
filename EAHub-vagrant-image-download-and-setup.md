@@ -1,0 +1,61 @@
+**Required software:**
+* Install Virtualbox
+* Install Virtualbox extensions
+* Install Vagrant
+
+**Download eahub vagrant box**  
+From [here](https://drive.google.com/open?id=0B2NgGKdbGAHZRnFTOGpnbVE4dlE)  
+This contains a virtualbox image of ubuntu server having lamp, drupal7 and eahub source pulled as of 10-Sep-15. it will not have the db data, you will have to download it separately.
+Everything has been configured according to https://github.com/tog22/eahub/wiki
+
+**Vagrant setup**
+
+Create a directory that will act as a shared folder between the VM and your host machine. Your vagrant ( config ) file will also be created in this directory.
+eg:  
+`mkdir eahub_dev`  
+
+`cd eahub_dev`
+
+**Add vagrant box**  
+vagrant box add [assign-a-box-name] /path/to/the/new.box  
+Eg:
+`vagrant box add eahub ~/Downloads/dev_eahub.box`
+
+**Initialize vagrant**  
+`vagrant init [name-of-box-you-just-created]` - this will create the Vagrantfile
+
+**Configure**  
+Enable port forwarding to your vm uncomment `config.vm.network "forwarded_port", guest: 80, host: 8080` in your_path/eahub_dev/Vagrantfile. Edit the port number if you prefer to.
+
+Add `127.0.0.1 local.effectivealtruismhub.com` to /etc/hosts on your host system (Not VM)
+
+------
+
+**Settings on the VM**
+
+cd to path containing Vagrantfile
+
+**Start the VM**  
+`vagrant up`
+
+**SSH into VM**  
+`vagrant ssh`
+
+**Download**  
+eahub db from http://bit.ly/1KXRPLu  
+
+**Import**  
+`mysql -u root -p eahub < /path/to/import_file.sq`  
+default root password `SXxYNe;wOm)G`
+
+**Configure**  
+/home/vagrant/eahub/sites/effectivealtruismhub.com/settings.php to reflect the forwarded port  
+change `$base_url = 'http://local.effectivealtruismhub.com:'`  
+to `$base_url = 'http://local.effectivealtruismhub.com:8080'`  
+Change port number if configured differently on the Vagrantfile
+
+restart apache server if necessary.
+
+----
+
+point browser to local.effectiveatruismhub.com:8080
