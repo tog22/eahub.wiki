@@ -59,3 +59,5 @@ restart apache server if necessary.
 ----
 
 point browser to local.effectiveatruismhub.com:8080
+
+To shutdown VM cd to Vagrantfile path and `vagrant halt`, start using `vagrant up`
