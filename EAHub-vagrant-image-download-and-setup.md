@@ -44,20 +44,22 @@ cd to path containing Vagrantfile
 **Download**  
 eahub db from http://bit.ly/1KXRPLu  
 
-**Import**  
+**Import**
+If you downloaded the database on your host machine, you'll need to move it to a directory that's shared between the host and virtual machines. By default, the directory that contains `Vagrantfile` on your host machine is linked to `/vagrant` on your virtual machine.
+
 `mysql -u root -p eahub < /path/to/import_file.sq`  
 default root password `SXxYNe;wOm)G`
 
 **Configure**  
-/home/vagrant/eahub/sites/effectivealtruismhub.com/settings.php to reflect the forwarded port  
-change `$base_url = 'http://local.effectivealtruismhub.com:'`  
+Edit `/home/vagrant/eahub/sites/effectivealtruismhub.com/settings.php` to reflect the forwarded port.
+Change `$base_url = 'http://local.effectivealtruismhub.com:'`  
 to `$base_url = 'http://local.effectivealtruismhub.com:8080'`  
 Change port number if configured differently on the Vagrantfile
 
-restart apache server if necessary.
+Restart Apache server if necessary (`sudo service apache2 restart`).
 
 ----
 
-point browser to local.effectiveatruismhub.com:8080
+Point browser to local.effectiveatruismhub.com:8080.
 
 To shutdown VM cd to Vagrantfile path and `vagrant halt`, start using `vagrant up`
