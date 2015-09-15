@@ -1,9 +1,7 @@
 **Required software:**
-* Install Virtualbox
-* Install Virtualbox extensions
-* Install Vagrant
-
-_Can someone add links above?_
+* Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+* Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+* Install [Vagrant](https://www.vagrantup.com/downloads.html)
 
 **Download eahub vagrant box**  
 From [here](https://drive.google.com/open?id=0B2NgGKdbGAHZRnFTOGpnbVE4dlE)  
