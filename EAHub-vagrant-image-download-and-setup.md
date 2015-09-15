@@ -3,6 +3,8 @@
 * Install Virtualbox extensions
 * Install Vagrant
 
+_Can someone add links above?_
+
 **Download eahub vagrant box**  
 From [here](https://drive.google.com/open?id=0B2NgGKdbGAHZRnFTOGpnbVE4dlE)  
 This contains a **virtualbox image** of ubuntu server having lamp, drupal7 and eahub source pulled as of 10-Sep-15. it will not have the db data, you will have to download it separately.
