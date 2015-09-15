@@ -1,6 +1,6 @@
 There are several methods for getting a local development copy of EA Hub. These include:
 
-* Using a premade vagrant image, which you may find easiest - for instructions see [[EAHub vagrant image download and setup]]
+* Using a premade vagrant image, which you may find easiest - for instructions see [[How to set up a local copy of EA Hub using the vagrant image]]
 * Installing it on your computer's AMP stack - see 'How to set up a local development copy under Ubuntu' below (similar steps will work on other OSes, e.g. on Mac OS X using MAMP)
 * Employing the user-friendly Acquia Dev Desktop program for Windows and Mac - see 'How to set up a local development copy using Acquia Dev Desktop' below
 
