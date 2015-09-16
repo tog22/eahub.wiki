@@ -52,7 +52,7 @@ default root password `SXxYNe;wOm)G`
 
 **Configure**  
 Edit `/home/vagrant/eahub/sites/effectivealtruismhub.com/settings.php` to reflect the forwarded port.
-Change `$base_url = 'http://local.effectivealtruismhub.com:'`  
+Change `$base_url = 'http://local.effectivealtruismhub.com'`  
 to `$base_url = 'http://local.effectivealtruismhub.com:8080'`  
 Change port number if configured differently on the Vagrantfile
 
@@ -62,4 +62,4 @@ Restart Apache server if necessary (`sudo service apache2 restart`).
 
 Point browser to local.effectiveatruismhub.com:8080.
 
-To shutdown VM cd to Vagrantfile path and `vagrant halt`, start using `vagrant up`
+To shut down VM cd to Vagrantfile path and `vagrant halt`, start using `vagrant up`
