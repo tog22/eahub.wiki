@@ -78,3 +78,7 @@ This approach uses Acquia Dev Desktop, which is only available for Windows and M
   6. Click the link to the local site. If it looks like the EA Hub, congrats, you're up and running!
 5. Log in via the link at the top right (which will take you to /user/login relative to your local install).
   1. An admin password for local copies is at http://bit.ly/1KXRPLu . If you don't already have access to it from getting the database ou'll need to ask Tom Ash <tog.ash@gmail.com> for access to that, or just click "Request Access".
+
+# Next steps
+
+For more, see [[Administering Drupal]].
