@@ -83,3 +83,10 @@ To move the directory to your host machine
 Change this line so that the first path corresponds to the location of the `eahub` directory on your host machine and the second path is `/home/vagrant/eahub`:
 
 `config.vm.synced_folder = "~/my_projects/eahub_code", "/home/vagrant/eahub"`
+
+**Next steps**
+
+Log in via the link at the top right (which will take you to /user/login relative to your local install).
+An admin password for local copies is at http://bit.ly/1KXRPLu . If you don't already have access to it from getting the database ou'll need to ask Tom Ash tog.ash@gmail.com for access to that, or just click "Request Access".
+
+For more, see [[Administering Drupal]]
